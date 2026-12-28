@@ -1,6 +1,6 @@
 # XDR log analysis assistant (RAG)
 
-An assistant that reads security alerts, summarises them, and answers an analyst's questions about them. It is the AI part of our graduation project at Sudan University of Science and Technology: an open-source security platform built from Wazuh, Zeek, TheHive and MISP for organisations that cannot afford commercial tools.
+An assistant that reads security alerts, summarises them, and answers an analyst's questions about them. It is the AI part of our research at Sudan University of Science and Technology: an open-source security platform built from Wazuh, Zeek, TheHive and MISP for organisations that cannot afford commercial tools.
 
 ## What it does
 
